@@ -1,0 +1,21 @@
+Data,Cidade,Categoria,Produto,Quantidade,Valor_Unitario
+2025-01-05,São Paulo,Eletrônicos,Notebook,2,3500
+2025-01-08,Campinas,Eletrônicos,Mouse,8,90
+2025-01-10,Santos,Eletrônicos,Teclado,5,120
+2025-01-12,São Paulo,Informática,Monitor,3,900
+2025-01-15,Campinas,Móveis,Cadeira Gamer,2,1200
+2025-01-20,Santos,Móveis,Escrivaninha,1,850
+2025-02-02,São Paulo,Eletrônicos,Mouse,10,90
+2025-02-05,Campinas,Informática,Notebook,1,3600
+2025-02-09,Santos,Informática,Monitor,2,920
+2025-02-12,São Paulo,Móveis,Cadeira Gamer,3,1250
+2025-02-18,Campinas,Eletrônicos,Teclado,6,120
+2025-02-25,Santos,Eletrônicos,Mouse,7,95
+2025-03-03,São Paulo,Informática,Notebook,2,3550
+2025-03-06,Campinas,Móveis,Escrivaninha,2,900
+2025-03-10,Santos,Eletrônicos,Monitor,2,950
+2025-03-14,São Paulo,Eletrônicos,Teclado,4,130
+2025-03-20,Campinas,Eletrônicos,Mouse,12,90
+2025-03-25,Santos,Móveis,Cadeira Gamer,1,1300
+2025-04-02,São Paulo,Informática,Notebook,3,3650
+2025-04-08,Campinas,Eletrônicos,Monitor,2,980
